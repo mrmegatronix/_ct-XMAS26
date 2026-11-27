@@ -38,11 +38,11 @@
   - **Resolution**: Optimised for 1080p viewing (1920x1080) with dynamic viewport budgeting.
   - **Layout & Overflow**: Zero clipping, zero ugly line wraps. Dynamic font auto-fit via `scripts/matrix-autofit.js`.
 
-## 3. Cocktails Specifications (Easy & Fabulous)
-1. **Mele Kalikimaka Mai Tai**: Dark Rum, White Rum, Lime Juice, Orgeat, Orange Curaçao. Garnish: Mint pine tree & umbrella.
-2. **Blue Hawaiian Blizzard**: White Rum / Vodka, Blue Curaçao, Pineapple Juice, Cream of Coconut. Garnish: Coconut snow rim & cherry.
-3. **Santa's Tiki Sunrise**: Island Rum, POG (Passion-Orange-Guava) juice, Grenadine sinker. Garnish: Hibiscus & candied orange.
-4. **Coconut Snow Drift Colada**: Spiced Coconut Rum, Pineapple, Coconut Cream, Nutmeg dusting. Garnish: Cinnamon sugar rim & holly mint.
+## 3. Cocktails Specifications (Confirmed Party Night Menu)
+1. **Mean and Green** (Coupe/Martini Glass): 30ml Midori, 15ml Vodka, 15ml Triple Sec, 60ml Pineapple Juice, 30ml Egg White.
+2. **Santa’s Sunrise** (Plastic Tiki Cups): 25ml Dark Rum, 25ml White Rum, 30ml Lime Juice, 30ml Guava Syrup, 15ml Passionfruit Syrup, topped with Soda & Lemonade.
+3. **The Muffin Man** (Martini Glass): 25ml Fireball, 25ml Frangelico, 30ml Gingerbread Syrup, 60ml Milk.
+4. **Perky the Monkey** (Martini Glass): 30ml Vodka, 15ml Kahlua, 15ml Triple Sec, 15ml Chocolate Syrup, 15ml Banana Syrup, 60ml Milk.
 5. **Virgin Palm Spritz (Mocktail)**: Guava nectar, pineapple, fresh lime, topped with ginger beer.
 
 ## 4. Active Context & Operational State
