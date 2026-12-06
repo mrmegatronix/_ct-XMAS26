@@ -190,9 +190,36 @@
 
         .cocktail-card {
             border-radius: 12px;
-            padding: 13px 15px;
+            padding: 11px 14px;
             border-left: 8px solid;
             box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .drink-art {
+            width: 56px;
+            height: 64px;
+            flex-shrink: 0;
+            background: rgba(255, 255, 255, 0.85);
+            border-radius: 10px;
+            padding: 4px;
+            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .drink-art svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+
+        .card-body {
+            flex: 1;
+            min-width: 0;
         }
 
         .c-green {
@@ -332,35 +359,120 @@
 
                 <main class="cocktails-list">
                     <article class="cocktail-card c-green">
-                        <div class="card-top">
-                            <h2 class="drink-name">1. Mean and Green</h2>
-                            <span class="drink-tag">Coupe / Martini</span>
+                        <div class="drink-art">
+                            <svg viewBox="0 0 80 90" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Lime wheel on rim -->
+                                <circle cx="58" cy="22" r="11" fill="#84cc16" stroke="#15803d" stroke-width="2"/>
+                                <circle cx="58" cy="22" r="7" fill="#d9f99d"/>
+                                <!-- Coupe/Martini bowl -->
+                                <path d="M14,22 Q14,48 40,50 Q66,48 66,22 Z" fill="#22c55e" stroke="#15803d" stroke-width="2.5"/>
+                                <!-- Silky egg-white foam -->
+                                <ellipse cx="40" cy="23" rx="25" ry="5.5" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.5"/>
+                                <!-- Cherry garnish -->
+                                <circle cx="38" cy="21" r="4.5" fill="#ef4444" stroke="#b91c1c" stroke-width="1.2"/>
+                                <circle cx="36.5" cy="19.5" r="1.3" fill="#fecaca"/>
+                                <!-- Stem & Base -->
+                                <line x1="40" y1="50" x2="40" y2="76" stroke="#15803d" stroke-width="3.5" stroke-linecap="round"/>
+                                <ellipse cx="40" cy="78" rx="16" ry="4" fill="#16a34a" stroke="#15803d" stroke-width="2"/>
+                            </svg>
                         </div>
-                        <p class="drink-desc">Bright emerald Midori melon, vodka, triple sec &amp; tropical pineapple juice shaken to a silky, velvety foam.</p>
+                        <div class="card-body">
+                            <div class="card-top">
+                                <h2 class="drink-name">1. Mean and Green</h2>
+                                <span class="drink-tag">Coupe / Martini</span>
+                            </div>
+                            <p class="drink-desc">Bright emerald Midori melon, vodka, triple sec &amp; tropical pineapple juice shaken to a silky, velvety foam.</p>
+                        </div>
                     </article>
 
                     <article class="cocktail-card c-sunrise">
-                        <div class="card-top">
-                            <h2 class="drink-name">2. Santa’s Sunrise</h2>
-                            <span class="drink-tag">Plastic Tiki Cup</span>
+                        <div class="drink-art">
+                            <svg viewBox="0 0 80 90" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Paper umbrella -->
+                                <line x1="44" y1="36" x2="60" y2="10" stroke="#92400e" stroke-width="2"/>
+                                <polygon points="46,12 69,7 63,24" fill="#ec4899" stroke="#be185d" stroke-width="1.5"/>
+                                <!-- Straw -->
+                                <line x1="34" y1="40" x2="24" y2="8" stroke="#06b6d4" stroke-width="3.5" stroke-linecap="round"/>
+                                <!-- Orange wheel -->
+                                <circle cx="22" cy="28" r="10" fill="#fb923c" stroke="#c2410c" stroke-width="2"/>
+                                <circle cx="22" cy="28" r="6" fill="#fed7aa"/>
+                                <!-- Plastic Tiki Cup with sunset gradient -->
+                                <defs>
+                                    <linearGradient id="sunGrad" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#facc15"/>
+                                        <stop offset="50%" stop-color="#f97316"/>
+                                        <stop offset="100%" stop-color="#e11d48"/>
+                                    </linearGradient>
+                                </defs>
+                                <path d="M23,28 L28,80 Q40,84 52,80 L57,28 Z" fill="url(#sunGrad)" stroke="#c2410c" stroke-width="2.2"/>
+                                <!-- Tiki face lines -->
+                                <path d="M33,46 L38,48 M47,46 L42,48 M33,60 Q40,65 47,60" stroke="#7c2d12" stroke-width="2" fill="none" stroke-linecap="round"/>
+                                <!-- Ice highlights -->
+                                <rect x="30" y="32" width="8" height="8" rx="2" fill="rgba(255,255,255,0.55)" transform="rotate(12 34 36)"/>
+                                <rect x="42" y="34" width="8" height="8" rx="2" fill="rgba(255,255,255,0.55)" transform="rotate(-10 46 38)"/>
+                            </svg>
                         </div>
-                        <p class="drink-desc">Dark &amp; white rum blended with zesty lime, sweet guava &amp; passionfruit, topped with crisp sparkling soda &amp; lemonade.</p>
+                        <div class="card-body">
+                            <div class="card-top">
+                                <h2 class="drink-name">2. Santa’s Sunrise</h2>
+                                <span class="drink-tag">Plastic Tiki Cup</span>
+                            </div>
+                            <p class="drink-desc">Dark &amp; white rum blended with zesty lime, sweet guava &amp; passionfruit, topped with crisp sparkling soda &amp; lemonade.</p>
+                        </div>
                     </article>
 
                     <article class="cocktail-card c-muffin">
-                        <div class="card-top">
-                            <h2 class="drink-name">3. The Muffin Man</h2>
-                            <span class="drink-tag">Martini Glass</span>
+                        <div class="drink-art">
+                            <svg viewBox="0 0 80 90" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Cinnamon stick -->
+                                <rect x="50" y="10" width="6" height="28" rx="2" fill="#92400e" stroke="#78350f" stroke-width="1.5" transform="rotate(24 53 24)"/>
+                                <!-- Martini glass -->
+                                <polygon points="14,24 66,24 40,56" fill="#f59e0b" stroke="#b45309" stroke-width="2.5" stroke-linejoin="round"/>
+                                <!-- Creamy foam top -->
+                                <ellipse cx="40" cy="24" rx="25" ry="5.5" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+                                <!-- Cinnamon dusting dots -->
+                                <circle cx="34" cy="23" r="1.4" fill="#92400e"/>
+                                <circle cx="40" cy="25" r="1.6" fill="#92400e"/>
+                                <circle cx="45" cy="22" r="1.3" fill="#92400e"/>
+                                <circle cx="38" cy="22" r="1.2" fill="#b45309"/>
+                                <!-- Stem & Base -->
+                                <line x1="40" y1="56" x2="40" y2="77" stroke="#b45309" stroke-width="3.5" stroke-linecap="round"/>
+                                <ellipse cx="40" cy="79" rx="16" ry="4" fill="#d97706" stroke="#b45309" stroke-width="2"/>
+                            </svg>
                         </div>
-                        <p class="drink-desc">Warm cinnamon Fireball, roasted hazelnut Frangelico &amp; spiced gingerbread syrup shaken smooth with chilled milk.</p>
+                        <div class="card-body">
+                            <div class="card-top">
+                                <h2 class="drink-name">3. The Muffin Man</h2>
+                                <span class="drink-tag">Martini Glass</span>
+                            </div>
+                            <p class="drink-desc">Warm cinnamon Fireball, roasted hazelnut Frangelico &amp; spiced gingerbread syrup shaken smooth with chilled milk.</p>
+                        </div>
                     </article>
 
                     <article class="cocktail-card c-monkey">
-                        <div class="card-top">
-                            <h2 class="drink-name">4. Perky the Monkey</h2>
-                            <span class="drink-tag">Martini Glass</span>
+                        <div class="drink-art">
+                            <svg viewBox="0 0 80 90" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Banana slice on rim -->
+                                <circle cx="58" cy="22" r="9.5" fill="#fde047" stroke="#ca8a04" stroke-width="2"/>
+                                <circle cx="58" cy="22" r="6" fill="#fef9c3"/>
+                                <!-- Martini glass -->
+                                <polygon points="14,24 66,24 40,56" fill="#7c2d12" stroke="#581c87" stroke-width="2.5" stroke-linejoin="round"/>
+                                <!-- Creamy choc-foam top -->
+                                <ellipse cx="40" cy="24" rx="25" ry="5.5" fill="#fde68a" stroke="#a21caf" stroke-width="1.5"/>
+                                <!-- Chocolate swirl -->
+                                <path d="M28,24 Q34,20 40,24 Q46,28 52,24" stroke="#451a03" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+                                <!-- Stem & Base -->
+                                <line x1="40" y1="56" x2="40" y2="77" stroke="#7e22ce" stroke-width="3.5" stroke-linecap="round"/>
+                                <ellipse cx="40" cy="79" rx="16" ry="4" fill="#c026d3" stroke="#7e22ce" stroke-width="2"/>
+                            </svg>
                         </div>
-                        <p class="drink-desc">Smooth vodka, coffee Kahlua &amp; zesty triple sec swirled with rich chocolate, sweet banana &amp; creamy milk.</p>
+                        <div class="card-body">
+                            <div class="card-top">
+                                <h2 class="drink-name">4. Perky the Monkey</h2>
+                                <span class="drink-tag">Martini Glass</span>
+                            </div>
+                            <p class="drink-desc">Smooth vodka, coffee Kahlua &amp; zesty triple sec swirled with rich chocolate, sweet banana &amp; creamy milk.</p>
+                        </div>
                     </article>
                 </main>
 
