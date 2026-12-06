@@ -3,27 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Coasters Christmas Party Cocktail Vouchers (A4 Business Card Sheet)</title>
+    <title>Coasters Christmas Party — 4x for $40 Cocktail Voucher Sheet (1-Sided A4)</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
     <style>
         * {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
-            -webkit-print-color-adjust: exact;
-            print-color-adjust: exact;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
         }
 
         body {
-            background-color: #090d16;
-            font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #0d131a;
+            font-family: 'Nunito', sans-serif;
             color: #ffffff;
             display: flex;
             flex-direction: column;
             align-items: center;
-            padding: 20px;
+            padding: 20px 16px 40px;
             min-height: 100vh;
         }
 
@@ -35,20 +35,21 @@
             justify-content: space-between;
             align-items: center;
             background: #0f172a;
-            padding: 12px 24px;
+            padding: 12px 20px;
             border-radius: 12px;
-            margin-bottom: 20px;
-            border: 1px solid #334155;
+            margin-bottom: 18px;
+            border: 2px solid #f59e0b;
             box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+            gap: 12px;
         }
 
         .controls-title {
-            font-size: 0.95rem;
-            font-weight: 700;
-            color: #fbbf24;
+            font-size: 0.92rem;
+            font-weight: 800;
+            color: #fde68a;
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 8px;
         }
 
         .btn-group {
@@ -61,226 +62,293 @@
             background: #1e293b;
             border: 1px solid #475569;
             color: #ffffff;
-            padding: 8px 12px;
+            padding: 7px 10px;
             border-radius: 6px;
-            width: 90px;
+            width: 82px;
             font-family: inherit;
-            font-weight: 700;
+            font-weight: 800;
             font-size: 0.85rem;
         }
 
         .btn {
-            padding: 10px 16px;
+            padding: 9px 15px;
             border-radius: 8px;
-            font-weight: 700;
-            font-size: 0.88rem;
+            font-weight: 800;
+            font-size: 0.85rem;
             text-decoration: none;
             cursor: pointer;
             display: inline-flex;
             align-items: center;
             gap: 6px;
-            border: 1px solid rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.2);
             background: rgba(255, 255, 255, 0.08);
             color: #ffffff;
+            white-space: nowrap;
         }
 
         .btn-print {
-            background: linear-gradient(135deg, #f59e0b, #d97706);
-            color: #000000;
+            background: linear-gradient(135deg, #f43f5e, #f59e0b);
+            color: #ffffff;
             border: none;
-            font-weight: 800;
+            font-weight: 900;
         }
 
-        /* EXACT A4 SHEET FOR 10 BUSINESS CARDS (2 COLS x 5 ROWS) */
+        /* EXACT A4 SHEET FOR 10 CARDS (2 COLS x 5 ROWS, 90mm x 55mm each, ZERO GAP) */
         .a4-voucher-sheet {
             width: 210mm;
             height: 297mm;
-            min-height: 297mm;
-            max-height: 297mm;
             background: #ffffff;
-            padding: 13.5mm 15mm;
-            display: grid;
-            grid-template-columns: repeat(2, 90mm);
-            grid-template-rows: repeat(5, 54mm);
-            gap: 0;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.75);
+            position: relative;
+            display: flex;
+            align-items: center;
             justify-content: center;
-            align-content: center;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+            overflow: hidden;
         }
 
-        /* INDIVIDUAL BUSINESS CARD VOUCHER (90mm x 54mm) */
+        .grid-wrap {
+            position: relative;
+            width: 180mm;
+            height: 275mm;
+            display: grid;
+            grid-template-columns: repeat(2, 90mm);
+            grid-template-rows: repeat(5, 55mm);
+            gap: 0;
+        }
+
+        /* Guillotine Crop Marks Outside the 180mm x 275mm Grid */
+        .crop-mark {
+            position: absolute;
+            background: #1e293b;
+            pointer-events: none;
+        }
+        .cm-v { width: 0.3mm; height: 7mm; }
+        .cm-h { width: 7mm; height: 0.3mm; }
+
+        /* Top crop marks */
+        .cm-t-0 { top: -9mm; left: 0; }
+        .cm-t-1 { top: -9mm; left: 90mm; }
+        .cm-t-2 { top: -9mm; left: 180mm; }
+        /* Bottom crop marks */
+        .cm-b-0 { bottom: -9mm; left: 0; }
+        .cm-b-1 { bottom: -9mm; left: 90mm; }
+        .cm-b-2 { bottom: -9mm; left: 180mm; }
+        /* Left crop marks */
+        .cm-l-0 { left: -9mm; top: 0; }
+        .cm-l-1 { left: -9mm; top: 55mm; }
+        .cm-l-2 { left: -9mm; top: 110mm; }
+        .cm-l-3 { left: -9mm; top: 165mm; }
+        .cm-l-4 { left: -9mm; top: 220mm; }
+        .cm-l-5 { left: -9mm; top: 275mm; }
+        /* Right crop marks */
+        .cm-r-0 { right: -9mm; top: 0; }
+        .cm-r-1 { right: -9mm; top: 55mm; }
+        .cm-r-2 { right: -9mm; top: 110mm; }
+        .cm-r-3 { right: -9mm; top: 165mm; }
+        .cm-r-4 { right: -9mm; top: 220mm; }
+        .cm-r-5 { right: -9mm; top: 275mm; }
+
+        /* INDIVIDUAL 1-SIDED VOUCHER CARD (90mm x 55mm) */
         .voucher-card {
             width: 90mm;
-            height: 54mm;
-            background: radial-gradient(circle at 85% 20%, #1e293b 0%, #090d16 70%, #030712 100%);
-            border: 1px dashed #94a3b8;
-            padding: 3mm 4mm;
+            height: 55mm;
+            background: linear-gradient(135deg, #fff1f2 0%, #fffbeb 48%, #ecfeff 100%);
+            border: 0.2mm solid rgba(15, 23, 42, 0.14);
+            padding: 2.2mm;
             position: relative;
             overflow: hidden;
             display: flex;
+        }
+
+        .card-rainbow-frame {
+            width: 100%;
+            height: 100%;
+            border-radius: 3mm;
+            padding: 0.9mm;
+            background: linear-gradient(135deg, #ff2e7e 0%, #ff8c00 28%, #facc15 52%, #10b981 76%, #06b6d4 100%);
+            display: flex;
+        }
+
+        .card-inner {
+            width: 100%;
+            height: 100%;
+            border-radius: 2.3mm;
+            background: linear-gradient(180deg, #ffffff 0%, #fffbeb 100%);
+            padding: 2.2mm 3mm 2mm;
+            display: flex;
             flex-direction: column;
             justify-content: space-between;
+            color: #0f172a;
+        }
+
+        /* Top Row: Logo + Title + Price Pill */
+        .v-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 2mm;
+        }
+
+        .v-brand {
+            display: flex;
+            align-items: center;
+            gap: 1.8mm;
+        }
+
+        .v-logo {
+            width: 7.2mm;
+            height: 7.2mm;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 0.4mm solid #f59e0b;
+            background: #0f172a;
+            flex-shrink: 0;
+        }
+
+        .v-brand-text strong {
+            display: block;
+            font-family: 'Fredoka', sans-serif;
+            font-size: 8.2pt;
+            font-weight: 700;
+            color: #be123c;
+            line-height: 1;
+            letter-spacing: 0.2px;
+        }
+
+        .v-brand-text span {
+            display: block;
+            font-size: 5.5pt;
+            font-weight: 800;
+            color: #0284c7;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            margin-top: 0.4mm;
+        }
+
+        .v-price-badge {
+            background: linear-gradient(135deg, #06b6d4 0%, #4f46e5 100%);
+            color: #fde047;
+            font-family: 'Fredoka', sans-serif;
+            font-size: 11.5pt;
+            font-weight: 700;
+            padding: 1mm 3.2mm;
+            border-radius: 2mm;
+            line-height: 1;
+            box-shadow: 0 1px 4px rgba(2, 132, 199, 0.25);
+            white-space: nowrap;
+        }
+
+        /* Center Banner: Event Date & Cocktail List */
+        .v-center {
+            background: linear-gradient(90deg, #db2777 0%, #ea580c 55%, #f59e0b 100%);
+            border-radius: 1.8mm;
+            padding: 1.4mm 2.5mm;
+            text-align: center;
             color: #ffffff;
         }
 
-        /* Inner Luxury Gold Frame */
-        .voucher-inner-border {
-            position: absolute;
-            inset: 2mm;
-            border: 1.5px solid #d4af37;
-            border-radius: 4px;
-            pointer-events: none;
+        .v-headline {
+            font-family: 'Fredoka', sans-serif;
+            font-size: 8.5pt;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+            text-transform: uppercase;
+            line-height: 1.05;
         }
 
-        .voucher-top {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            z-index: 2;
+        .v-drinks {
+            font-size: 5.7pt;
+            font-weight: 800;
+            color: #fef08a;
+            margin-top: 0.4mm;
+            white-space: nowrap;
         }
 
-        .voucher-brand {
-            display: flex;
-            align-items: center;
-            gap: 6px;
+        /* 4 Punch Circles Row (like Corona bucket punch circles) */
+        .v-punch-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.8mm;
+            margin: 0.5mm 0;
         }
 
-        .voucher-logo {
-            height: 26px;
-            width: auto;
-        }
-
-        .voucher-brand-text {
+        .punch-slot {
+            background: #f8fafc;
+            border: 0.35mm solid #cbd5e1;
+            border-radius: 1.6mm;
+            padding: 1mm 1mm 0.8mm;
             display: flex;
             flex-direction: column;
-        }
-
-        .voucher-brand-text strong {
-            font-family: 'Cinzel', serif;
-            font-size: 0.62rem;
-            color: #fbbf24;
-            letter-spacing: 0.8px;
-        }
-
-        .voucher-brand-text span {
-            font-size: 0.5rem;
-            color: #38bdf8;
-            font-weight: 700;
-            letter-spacing: 0.8px;
-        }
-
-        .voucher-price-badge {
-            background: linear-gradient(135deg, #f59e0b, #b45309);
-            color: #000000;
-            font-weight: 900;
-            font-size: 0.78rem;
-            padding: 2px 8px;
-            border-radius: 4px;
-            letter-spacing: 0.5px;
-            border: 1px solid #fef08a;
-        }
-
-        /* Center Offer */
-        .voucher-center {
-            text-align: center;
-            z-index: 2;
-            margin: 1px 0;
-        }
-
-        .voucher-headline {
-            font-size: 0.86rem;
-            font-weight: 900;
-            color: #fef08a;
-            letter-spacing: 0.6px;
-            text-transform: uppercase;
-            line-height: 1.1;
-        }
-
-        .voucher-sub {
-            font-size: 0.54rem;
-            font-weight: 800;
-            color: #fda4af;
-            letter-spacing: 0.7px;
-            text-transform: uppercase;
-            margin-top: 2px;
-        }
-
-        .voucher-choices {
-            font-size: 0.5rem;
-            color: #38bdf8;
-            margin-top: 2px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.4px;
-        }
-
-        .voucher-terms {
-            font-size: 0.36rem;
-            line-height: 1.2;
-            color: #cbd5e1;
-            text-align: center;
-            z-index: 2;
-            padding: 0 2px;
-        }
-
-        .voucher-terms strong {
-            color: #fbbf24;
-        }
-
-        /* Redemption Punch Boxes & Serial Footer */
-        .voucher-bottom {
-            display: flex;
-            justify-content: space-between;
             align-items: center;
-            z-index: 2;
-            border-top: 1px solid rgba(212, 175, 55, 0.35);
-            padding-top: 3px;
+            justify-content: center;
+            gap: 0.6mm;
         }
 
-        .punch-boxes {
-            display: flex;
-            gap: 6px;
-        }
+        .punch-slot:nth-child(1) { background: #f0fdf4; border-color: #4ade80; }
+        .punch-slot:nth-child(2) { background: #fff7ed; border-color: #fb923c; }
+        .punch-slot:nth-child(3) { background: #fffbeb; border-color: #fbbf24; }
+        .punch-slot:nth-child(4) { background: #fdf4ff; border-color: #e879f9; }
 
-        .punch-pill {
-            background: #ffffff;
-            color: #0f172a;
-            font-size: 0.56rem;
-            font-weight: 900;
-            padding: 2px 7px;
-            border-radius: 3px;
-            border: 1px solid #f59e0b;
-            display: flex;
-            align-items: center;
-            gap: 4px;
-        }
-
-        .punch-circle {
-            width: 8px;
-            height: 8px;
-            border: 1.5px solid #0f172a;
+        .punch-ring {
+            width: 6.2mm;
+            height: 6.2mm;
             border-radius: 50%;
-            display: inline-block;
+            border: 0.45mm dashed #0f172a;
+            background: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Fredoka', sans-serif;
+            font-size: 7.5pt;
+            font-weight: 700;
+            color: #475569;
         }
 
-        .voucher-meta {
-            text-align: right;
-            font-size: 0.48rem;
-            color: #94a3b8;
-            line-height: 1.2;
+        .punch-label {
+            font-size: 5pt;
+            font-weight: 900;
+            text-transform: uppercase;
+            color: #334155;
+            letter-spacing: 0.2px;
+            white-space: nowrap;
+        }
+
+        /* Bottom Row: Terms & Serial */
+        .v-bottom {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 2mm;
+            border-top: 0.25mm solid #e2e8f0;
+            padding-top: 0.9mm;
+        }
+
+        .v-terms {
+            font-size: 4.5pt;
+            line-height: 1.15;
+            color: #475569;
             font-weight: 700;
         }
 
-        .voucher-serial {
-            color: #fbbf24;
+        .v-serial {
             font-family: monospace;
-            font-size: 0.58rem;
+            font-size: 6.5pt;
             font-weight: 900;
+            color: #be123c;
+            background: #ffe4e6;
+            padding: 0.5mm 1.6mm;
+            border-radius: 1mm;
+            white-space: nowrap;
+        }
+
+        @page {
+            size: A4 portrait;
+            margin: 0;
         }
 
         @media print {
             body {
-                background: none !important;
+                background: #ffffff !important;
                 padding: 0 !important;
                 margin: 0 !important;
             }
@@ -289,12 +357,8 @@
             }
             .a4-voucher-sheet {
                 box-shadow: none !important;
-                margin: 0 auto !important;
+                margin: 0 !important;
                 page-break-after: avoid !important;
-            }
-            @page {
-                size: A4 portrait;
-                margin: 0;
             }
         }
     </style>
@@ -304,68 +368,98 @@
     <div class="controls-bar no-print">
         <div class="controls-title">
             <span>🎟️</span>
-            <span>Coasters Christmas Party Cocktail Vouchers • Full A4 Sheet (10 Business Cards / Sheet)</span>
+            <span>4x for $40 Cocktail Voucher Sheet • 1-Sided A4 (10 Cards / Sheet • 90×55mm + Crop Marks)</span>
         </div>
         <div class="btn-group">
-            <label style="font-size:0.8rem; color:#cbd5e1;">Start #:</label>
+            <label style="font-size:0.8rem; color:#cbd5e1;" for="start-serial">Start #:</label>
             <input type="number" id="start-serial" class="batch-input" value="101" min="1" onchange="renderVouchers()">
+            <a href="cocktail-poster.html" class="btn">🍹 A4 Poster</a>
             <a href="admin.html" class="btn">⚙️ Admin Hub</a>
-            <button class="btn btn-print" onclick="window.print()">🖨️ Print Voucher Sheet (Ctrl+P)</button>
+            <button class="btn btn-print" onclick="window.print()">🖨️ Print 1-Sided Sheet (Ctrl+P)</button>
         </div>
     </div>
 
-    <!-- A4 10-Up Business Card Sheet -->
-    <div class="a4-voucher-sheet" id="voucher-grid">
-        <!-- Populated dynamically via JS for instant serial numbering -->
+    <!-- A4 10-Up 1-Sided Punch Card Sheet -->
+    <div class="a4-voucher-sheet">
+        <div class="grid-wrap" id="voucher-grid">
+            <!-- Outer Guillotine Crop Marks -->
+            <div class="crop-mark cm-v cm-t-0"></div>
+            <div class="crop-mark cm-v cm-t-1"></div>
+            <div class="crop-mark cm-v cm-t-2"></div>
+            <div class="crop-mark cm-v cm-b-0"></div>
+            <div class="crop-mark cm-v cm-b-1"></div>
+            <div class="crop-mark cm-v cm-b-2"></div>
+            <div class="crop-mark cm-h cm-l-0"></div>
+            <div class="crop-mark cm-h cm-l-1"></div>
+            <div class="crop-mark cm-h cm-l-2"></div>
+            <div class="crop-mark cm-h cm-l-3"></div>
+            <div class="crop-mark cm-h cm-l-4"></div>
+            <div class="crop-mark cm-h cm-l-5"></div>
+            <div class="crop-mark cm-h cm-r-0"></div>
+            <div class="crop-mark cm-h cm-r-1"></div>
+            <div class="crop-mark cm-h cm-r-2"></div>
+            <div class="crop-mark cm-h cm-r-3"></div>
+            <div class="crop-mark cm-h cm-r-4"></div>
+            <div class="crop-mark cm-h cm-r-5"></div>
+        </div>
     </div>
 
     <script>
         function renderVouchers() {
             const startNum = parseInt(document.getElementById('start-serial').value, 10) || 101;
-            const container = document.getElementById('voucher-grid');
-            container.innerHTML = '';
+            const grid = document.getElementById('voucher-grid');
+            grid.querySelectorAll('.voucher-card').forEach(el => el.remove());
 
             for (let i = 0; i < 10; i++) {
                 const serial = String(startNum + i).padStart(4, '0');
                 const card = document.createElement('div');
                 card.className = 'voucher-card';
                 card.innerHTML = `
-                    <div class="voucher-inner-border"></div>
-                    <div class="voucher-top">
-                        <div class="voucher-brand">
-                            <img src="assets/coasters-logo.png" alt="Coasters Tavern" class="voucher-logo">
-                            <div class="voucher-brand-text">
-                                <strong>COASTERS TAVERN</strong>
-                                <span>WWW.COASTERSTAVERN.CO.NZ</span>
+                    <div class="card-rainbow-frame">
+                        <div class="card-inner">
+                            <div class="v-top">
+                                <div class="v-brand">
+                                    <img src="assets/coasters-logo.png" alt="Coasters Tavern" class="v-logo">
+                                    <div class="v-brand-text">
+                                        <strong>COASTERS TAVERN</strong>
+                                        <span>Sat 12th December Only</span>
+                                    </div>
+                                </div>
+                                <div class="v-price-badge">4x FOR $40</div>
                             </div>
-                        </div>
-                        <div class="voucher-price-badge">2x FOR $20</div>
-                    </div>
 
-                    <div class="voucher-center">
-                        <div class="voucher-headline">Coasters Christmas Party Cocktail Voucher</div>
-                        <div class="voucher-sub">Redeem for Any Selected Party Cocktail</div>
-                        <div class="voucher-choices">
-                            Valid Only on Event Night: Sat 12 Dec 2026 &bull; Tiki Cocktail Garden
-                        </div>
-                    </div>
+                            <div class="v-center">
+                                <div class="v-headline">Party Cocktail Voucher &bull; Punch 1 Per Drink</div>
+                                <div class="v-drinks">Mean &amp; Green &bull; Santa’s Sunrise &bull; The Muffin Man &bull; Perky the Monkey</div>
+                            </div>
 
-                    <div class="voucher-terms">
-                        <strong>T's &amp; C's APPLY:</strong> Only redeemable on the night of the event (12 Dec 2026) at Coasters Tavern (coasterstavern.co.nz). Subject to availability. Must be presented at the time of order. Not redeemable for cash or in conjunction with any other offer. Non-refundable. R18+ &ndash; Host responsibility policies apply. ID may be required.
-                    </div>
+                            <div class="v-punch-row">
+                                <div class="punch-slot">
+                                    <div class="punch-ring">1</div>
+                                    <span class="punch-label">Drink 1</span>
+                                </div>
+                                <div class="punch-slot">
+                                    <div class="punch-ring">2</div>
+                                    <span class="punch-label">Drink 2</span>
+                                </div>
+                                <div class="punch-slot">
+                                    <div class="punch-ring">3</div>
+                                    <span class="punch-label">Drink 3</span>
+                                </div>
+                                <div class="punch-slot">
+                                    <div class="punch-ring">4</div>
+                                    <span class="punch-label">Drink 4</span>
+                                </div>
+                            </div>
 
-                    <div class="voucher-bottom">
-                        <div class="punch-boxes">
-                            <div class="punch-pill"><span class="punch-circle"></span> DRINK 1</div>
-                            <div class="punch-pill"><span class="punch-circle"></span> DRINK 2</div>
-                        </div>
-                        <div class="voucher-meta">
-                            <div class="voucher-serial">NO. #${serial}</div>
-                            <div>T's &amp; C's APPLY</div>
+                            <div class="v-bottom">
+                                <div class="v-terms">Valid Sat 12 Dec 2026 only. Present at bar on order. R18+ Host Responsibility applies. Non-refundable.</div>
+                                <div class="v-serial">#${serial}</div>
+                            </div>
                         </div>
                     </div>
                 `;
-                container.appendChild(card);
+                grid.appendChild(card);
             }
         }
 
