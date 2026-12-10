@@ -39,7 +39,7 @@
   - **Layout & Overflow**: Zero clipping, zero ugly line wraps. Dynamic font auto-fit via `scripts/matrix-autofit.js`.
 
 ## 3. Cocktails Specifications (Confirmed Party Night Menu)
-1. **Mean and Green** (Coupe/Martini Glass): 30ml Midori, 15ml Vodka, 15ml Triple Sec, 60ml Pineapple Juice, 30ml Egg White.
+1. **The Grinch** (Coupe/Martini Glass): 30ml Midori, 15ml Vodka, 15ml Triple Sec, 60ml Pineapple Juice, 30ml Egg White.
 2. **Santa’s Sunrise** (Plastic Tiki Cups): 25ml Dark Rum, 25ml White Rum, 30ml Lime Juice, 30ml Guava Syrup, 15ml Passionfruit Syrup, topped with Soda & Lemonade.
 3. **The Muffin Man** (Martini Glass): 25ml Fireball, 25ml Frangelico, 30ml Gingerbread Syrup, 60ml Milk.
 4. **Perky the Monkey** (Martini Glass): 30ml Vodka, 15ml Kahlua, 15ml Triple Sec, 15ml Chocolate Syrup, 15ml Banana Syrup, 60ml Milk.
